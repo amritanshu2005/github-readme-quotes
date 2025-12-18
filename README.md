@@ -15,7 +15,7 @@
 <img align="center" src="https://img.shields.io/discord/779439447736451132?label=discord-server&style=flat-square" />
 </a>
 
-<br><br>
+<br>
 
 ## Current status
 
